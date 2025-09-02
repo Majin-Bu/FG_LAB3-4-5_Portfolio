@@ -1,0 +1,14 @@
+.about-section h2 {
+    background: linear-gradient(135deg, #9d50bb, #6e48aa, #b983ff, #5e2bff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+    animation: galaxyMove 5s infinite alternate;
+  }
+  
+  @keyframes galaxyMove {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+  }
+  
